@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Felices 10 Meses 💞✨</title>
+<style>
+  /* Fondo galáctico animado con fuegos artificiales suaves */
+  body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Capa de estrellas y fuegos artificiales */
+  @keyframes firework {
+    0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+  }
+
+  .firework {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: radial-gradient(circle, #ffb6c1, #f9a8d4, transparent);
+    border-radius: 50%;
+    box-shadow:
+      0 0 10px #ffb6c1,
+      0 0 20px #f9a8d4,
+      0 0 30px #ffb6c1;
+    animation: firework 3s ease-in-out infinite;
+  }
+
+  /* Varias partículas en diferentes posiciones */
+  .firework:nth-child(1) { left: 20%; animation-delay: 0s; }
+  .firework:nth-child(2) { left: 40%; animation-delay: 1s; }
+  .firework:nth-child(3) { left: 60%; animation-delay: 2s; }
+  .firework:nth-child(4) { left: 80%; animation-delay: 1.5s; }
+  .firework:nth-child(5) { left: 30%; animation-delay: 0.5s; }
+  .firework:nth-child(6) { left: 70%; animation-delay: 2.5s; }
+
+  /* 💖 Textos románticos flotantes */
+  .texto-superior, .texto-inferior {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    color: #ffb6c1;
+    text-shadow: 0 0 8px #f9a8d4, 0 0 15px #ffd6e0;
+    animation: brillar 3s ease-in-out infinite alternate;
+    z-index: 5;
+    pointer-events: none;
+  }
+
+  .texto-superior {
+    top: 5%;
+    font-size: 32px;
+  }
+
+  .texto-inferior {
+    bottom: 4%;
+    font-size: 26px;
+    color: #ffd6e0;
+    text-shadow: 0 0 10px #ffc6e5, 0 0 20px #f8a8d8;
+  }
+
+  @keyframes brillar {
+    from { opacity: 0.8; text-shadow: 0 0 5px #fff, 0 0 10px #ffb6c1; }
+    to { opacity: 1; text-shadow: 0 0 15px #f9a8d4, 0 0 25px #ffd6e0; }
+  }
+
+  /* Libro */
+  .book {
+    position: relative;
+    width: 320px;
+    height: 420px;
+    perspective: 2000px;
+    transform-style: preserve-3d;
+    z-index: 10;
+  }
+
+  .page {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transform-origin: left;
+    transition: transform 1s ease-in-out;
+    backface-visibility: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  /* Portadas */
+  .cover-front, .cover-back {
+    background: black;
+    z-index: 10;
+  }
+
+  .cover-front img,
+  .cover-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Páginas interiores */
+  .page1, .page2, .page3, .page4, .page5, .page6 {
+    background: red;
+    color: white;
+    font-size: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+    line-height: 1.4;
+    text-align: justify;
+    overflow-y: auto;
+  }
+
+  .img-pagina {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.4);
+  }
+
+  .frase-final {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff5f5;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+  }
+
+  /* Efecto de pasar página */
+  .page:nth-child(2) { z-index: 9; }
+  .page:nth-child(3) { z-index: 8; }
+  .page:nth-child(4) { z-index: 7; }
+  .page:nth-child(5) { z-index: 6; }
+  .page:nth-child(6) { z-index: 5; }
+  .page:nth-child(7) { z-index: 4; }
+  .page:nth-child(8) { z-index: 3; }
+
+  .flipped {
+    transform: rotateY(-180deg);
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+
+<!-- 🌌 Capa animada del fondo -->
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+
+<!-- ✨ Textos románticos -->
+<div class="texto-superior">Feliz 10 Meses ❤️‍🩹👑✨</div>
+<div class="texto-inferior">Especialmente Para Tí💌</div>
+
+<div class="book">
+  <!-- ✅ Portada personalizada -->
+  <div class="page cover-front">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4svP2JUyQnf6atR4vPE-IcY0QT8SYPplp5KyhGr-4Jg&s=10" alt="Portada personalizada">
+  </div>
+
+  <div class="page page1">
+    Holiis soy yo de nuevo jiji 👀🥺❤️ Oye princesa recuerdas cuando fue la primera vez que nos encontramos esa primera vez donde ninguno de los dos sabía que llegaríamos a tener una relación tan bonish ❤️‍🩹🫶✨.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYigBgtnbl9i0HVHNHIM9UqlVzH6mP2KGMrneM7PObtA&s=10" alt="Imagen página 1" class="img-pagina">
+  </div>
+
+  <div class="page page2">
+    En ese momento yo estaba mongolito jiji bueno todavía verdad 🙈👀 en ese momento esa sensación sabía que te quería a ti y sí conforme fue pasando el tiempo me di cuenta que estaba tan enamorado de tí que incluso la demás gente no me importaba por qué yo sabía desde el fondo de mi corazón de pollito que eras buena pero sobre todo tenías un corazón tan lindo y entonces te quiero a ti por siempre ❤️‍🩹✨.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBG9ZxkrnawgsfE5h7dzULMXEXUUavCivWurhD1dVQpg&s=10" alt="Imagen página 2" class="img-pagina">
+  </div>
+
+  <div class="page page3">
+    Pero no solo eso, sí no qué también sabía que eras una princesita recuerdo también cuando dormiamos las primeras noches en llamada cada vez más hacías que mi corazoncito se sintiera bien y esa sensación tan Waos que ni yo mismo me lo podía creer como había pasado tan rápido pero tan bonito ❤️‍🩹🫶✨.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG5P37icHX181Qsf_UHXds68gbebtcFbAnD8NAl4Xdhw&s" alt="Imagen página 3" class="img-pagina">
+  </div>
+
+  <div class="page page4">
+    Y si por qué tal vez paso tan rápido todo eso, pero sabes también fue y seguira siendo una sensación muy bonita y única por qué el amor que te tengo no solo es amor sí no qué también es comprensión, cariño y confíanza y respeto, por qué tal vez yo podré ser un mongolito o un supelman o un simple novio pero tú para mí eres alguien increíble, única y no solo por qué eres mi novia, sí no también por qué eres mi compañera de vida ❤️🫶.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTg-D74LyeB95zmO85uoyNcncbpOCetwNe-1ZEnxAzsA&s=10" alt="Imagen página 4" class="img-pagina">
+  </div>
+
+  <div class="page page5">
+    Pero también recuerda qué tú no solo fuiste el mejor regalo que la vida me pudo haber dado, sí no qué también fuiste y eres y seguirás siendo la mejor compañera, hija, hermana, mamá que la vida nos pudo haber regalado eres una de esas personitas que sin duda alguna se merece miles de abrazos pero no solo eso sí no qué también que también mucho cariño, amor y comprensión por qué sí aún que tal vez tú no lo sepas pero sabes has estado haciendo muy buen trabajo todo esté tiempo y te felicito mucho por el gran esfuerzo y dedicación que haces, en el trabajo en tu casa y en cuidar a la princesita jiji también te felicito por el gran amor que me brindas día con día no importa si para ti es poco o mucho por qué apesar de eso tengo claro qué eres sin duda la mejor novia que he tenido ❤️‍🩹✨.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrfjXGKMwxXRQSo9uOZFe24IXnybKhz7e_LIAPLd0GXA&s=10" alt="Imagen página 5" class="img-pagina">
+  </div>
+
+  <div class="page page6">
+    Gracias una vez más por ese gran esfuerzo que haces día con día y por enseñarme a amar tan bonito tú corazón pero también gracias por amarme tan lindo y bonito también por esa atención y cariño que me pones por qué apesar de que tú día haya sido malo o simplemente bueno ahí estás tú con una llamaditap qué me alegran los días con tan solo escuchar tú voz, felices 10 meses mi amor y que sigamos cumpliendo aún más tii amooo ❤️‍🩹✨🫶.
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMwNzyuyyWNUK_NXpH96a80YfWXVSLld7MTc7hVw7iPQ&s=10" alt="Imagen página 6" class="img-pagina">
+    <div class="frase-final">Feliz 10 Meses Mi Amor, Te Amo ❤️‍🩹👑✨</div>
+  </div>
+
+  <!-- ✅ Contraportada personalizada -->
+  <div class="page cover-back">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmP0vs8jQKSx-9WQLK9uqkFy0LfHv6uo0sEVh3aOS0gA&s=10" alt="Contraportada personalizada">
+  </div>
+</div>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  let current = 0;
+
+  document.body.addEventListener('click', () => {
+    if (current < pages.length) {
+      pages[current].classList.add('flipped');
+      current++;
+    }
+  });
+</script>
+
+</body>
+</html>
